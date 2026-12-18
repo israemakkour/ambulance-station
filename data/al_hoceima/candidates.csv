@@ -1,0 +1,13 @@
+id,name,lat,lon,base_cost,fortification_cost,disaster_cost,elevation_m,access_score
+0,Site 0 · Centre / Place Mohammed VI,35.2442,-3.936,11,4,15,55,0.92
+1,Site 1 · Plateau Mirador Sud,35.2458,-3.931,10,5,15,85,0.84
+2,Site 2 · Hay El Manzeh / Axe Sud,35.2385,-3.9325,9,3,12,62,0.9
+3,Site 3 · Souani / Entrée Sud-Est,35.232,-3.924,9,4,13,38,0.88
+4,Site 4 · Barrio Briro / Ouest,35.2415,-3.942,10,4,14,68,0.82
+5,Site 5 · Marmuca / Hauteurs Ouest,35.2345,-3.9405,11,5,16,95,0.76
+6,Site 6 · Sfiha / Littoral Est,35.2295,-3.9165,10,6,16,22,0.74
+7,Site 7 · Zone Portuaire / Accès Haut,35.249,-3.9365,12,6,18,48,0.78
+8,Site 8 · Ajdir / Pôle Est,35.2165,-3.9055,9,4,13,28,0.86
+9,Site 9 · Izemmouren / Versant Ouest,35.2315,-3.9505,10,5,15,110,0.72
+10,Site 10 · Côté Sud / Rocade,35.2255,-3.932,8,3,11,75,0.85
+11,Site 11 · Corniche / Hauteurs Quemado,35.2435,-3.9265,11,5,16,72,0.79
