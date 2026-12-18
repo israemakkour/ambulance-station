@@ -24,7 +24,7 @@ ambulance-station/
 ├── couverture_tabou.py
 ├── data/
 │   └── al_hoceima/
-│       ├── generate_al_hoceima_data.py
+│       ├── generate_data.py
 │       ├── neighborhoods.csv
 │       ├── candidates.csv
 │       ├── travel_time_normal.csv
